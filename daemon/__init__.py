@@ -1,0 +1,1 @@
+"""VoiceToClaudeCode daemon package."""

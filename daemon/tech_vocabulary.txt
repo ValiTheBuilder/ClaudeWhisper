@@ -1,0 +1,1 @@
+FastAPI, React, TypeScript, Vite, Tailwind, Tailscale, ChromaDB, n8n, OpenRouter, Docker, Compose, Redis, SQLite, APScheduler, Jellyfin, Immich, Syncthing, Obsidian, Memos, JARVIS Dashboard, CoachAI, Second Brain, Garmin, Whisper, Claude Code, MCP Server, Ubuntu, Homelab, PWA, REST API, WebSocket, OAuth, JWT, Cursor, Anthropic, Gemini, OpenAI, GitHub, ssh, npm, pip, brew.

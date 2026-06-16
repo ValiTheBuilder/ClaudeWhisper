@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  LaunchAgent for the ClaudeWhisper dictation daemon.
+
+  The install script rewrites __START_DAEMON__ with the absolute path to
+  scripts/start_daemon.sh before copying this file to
+  ~/Library/LaunchAgents/. Load with:
+
+      launchctl load ~/Library/LaunchAgents/com.claudewhisper.daemon.plist
+-->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.claudewhisper.daemon</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>__START_DAEMON__</string>
+    </array>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>KeepAlive</key>
+    <true/>
+
+    <key>ProcessType</key>
+    <string>Interactive</string>
+
+    <!-- Raw stdout/stderr capture (crashes, tracebacks). The structured app
+         log is written separately by the daemon to voicedaemon.log, so these
+         point to a different file to avoid duplicated lines. -->
+    <key>StandardOutPath</key>
+    <string>__STDIO_LOG__</string>
+
+    <key>StandardErrorPath</key>
+    <string>__STDIO_LOG__</string>
+</dict>
+</plist>
